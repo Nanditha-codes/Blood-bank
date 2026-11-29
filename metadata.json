@@ -1,0 +1,6 @@
+{
+  "name": "VitalDrop — Blood Bank Network",
+  "description": "Mobile-first blood bank network connecting donors, verified blood banks, and emergency blood requests with real-time stock tracking and AI guidance.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
